@@ -1,0 +1,5 @@
+{
+  "name": "Etsy Niche Navigator",
+  "description": "An application to help you research best-selling product niches on Etsy by automatically applying the 'best-seller' filter to your searches.",
+  "requestFramePermissions": []
+}
